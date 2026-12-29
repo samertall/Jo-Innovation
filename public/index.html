@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jo-Innovation | Jordan's innovation pulse</title>
+<meta name="description" content="An independent discovery portal covering Jordanian innovation, the global diaspora, AI, founders, finance, news and community events.">
+<meta name="theme-color" content="#08080a"><link rel="canonical" href="https://jo-innovation.samertall.com/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css"><script defer src="/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+ <div class="header-inner">
+ <a class="brand" href="#home" aria-label="Jo-Innovation home"><span class="brandmark">JI<span></span></span><span>Jo<span class="gold">-Innovation</span><small>BY SAMERTALL</small></span></a>
+ <nav aria-label="Main navigation" id="navigation"><a href="#home" data-nav="home">Discover</a><a href="#news" data-nav="news">News</a><a href="#events" data-nav="events">Events</a><a href="#milestones" data-nav="milestones">Milestones</a><a href="#community" data-nav="community">Community</a></nav>
+ <div class="header-actions"><button class="icon-button" id="theme" aria-label="Switch color theme" title="Switch color theme">☀</button><button class="icon-button" id="saved" aria-label="Saved stories" title="Saved stories">♡ <span id="saved-count">0</span></button><button class="icon-button mobile" id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button></div>
+ </div>
+</header>
+<main id="main" class="shell">
+ <section id="home" class="hero">
+  <div class="hero-content">
+    <p class="kicker"><span class="dot"></span> JORDAN'S INNOVATION PULSE</p>
+    <h1>Innovation<br>knows <span class="gradient">no borders.</span></h1>
+    <p class="intro">Discover the founders, ideas, capital and community shaping Jordan’s technology future — at home and around the world.</p>
+    <div class="hero-actions"><a class="button primary" href="#news">Explore the stories <span>↘</span></a><a class="button secondary" href="#events">Explore events <span>→</span></a></div>
+    <div class="source-note">Independent discovery portal · <a href="https://jordaninnovation.ai/" target="_blank" rel="noopener noreferrer">Source: Jordan Innovation ↗</a></div>
+  </div>
+  <div class="hero-visual"><img src="/assets/amman.jpg" alt="Amman's skyline viewed from Al Ashrafiyeh" fetchpriority="high"><div class="photo-overlay"></div><div class="location"><span class="dot"></span> AMMAN, JORDAN</div><div class="photo-caption"><span>31.95° N / 35.93° E</span><strong>From Jordan.<br>For the world.</strong></div></div>
+ </section>
+ <div class="metrics" aria-label="Catalog overview">
+  <div><span class="metric-value" id="news-count">—</span><span>Stories in the archive</span></div><div><span class="metric-value" id="event-count">—</span><span>Event editions</span></div><div><span class="metric-value" id="highlight-count">—</span><span>2026 milestones</span></div><div><span class="metric-value gold" id="sync-date">—</span><span>Last source check · Jordan time</span></div>
+ </div>
+ <section id="events" class="section">
+  <div class="section-head"><div><p class="kicker">THE GLOBAL NETWORK</p><h2>Connect in person.</h2><p>Upcoming gatherings and past editions around the world.</p></div><a class="textlink" href="https://jordaninnovation.ai/" target="_blank" rel="noopener noreferrer">Original program ↗</a></div>
+  <div id="events-grid" class="events-grid" aria-live="polite"><p class="loading">Loading event listings…</p></div>
+ </section>
+ <section id="news" class="section">
+  <div class="section-head"><div><p class="kicker">THE KNOWLEDGE HUB</p><h2>Explore the latest.</h2><p>Stories and ideas discovered through the Jordan Innovation reading archive.</p></div><span class="status" id="source-status">Checking catalog…</span></div>
+  <div class="controls">
+   <label class="search"><span aria-hidden="true">⌕</span><input type="search" placeholder="Search stories, companies, publishers…" id="search" aria-label="Search stories"></label>
+   <label class="select-wrapper"><span class="sr-only">Month</span><select id="period"><option value="">All months</option></select></label>
+   <label class="select-wrapper"><span class="sr-only">Sort stories</span><select id="sort"><option value="recent">Newest first</option><option value="oldest">Oldest first</option><option value="title">Title A–Z</option></select></label>
+  </div>
+  <div class="filters" id="filters" aria-label="Filter by topic"></div>
+  <div class="results-bar"><span id="results-count" role="status"></span><button class="textlink" id="clear" hidden>Clear filters</button></div>
+  <div class="news-grid" id="news-grid"></div>
+  <div class="pagination" id="pagination" hidden><button id="previous" class="button secondary">← Previous</button><span id="page-label"></span><button id="next" class="button secondary">Next →</button></div>
+ </section>
+ <section id="milestones" class="section">
+  <div class="section-head"><div><p class="kicker">YEAR IN REVIEW</p><h2>Made in Jordan. Made for more.</h2><p>Innovation milestones from the 2026 retrospective.</p></div><a class="textlink" href="https://jordaninnovation.ai/builds" target="_blank" rel="noopener noreferrer">Full retrospective ↗</a></div>
+  <div class="milestone-list" id="milestones-grid"></div>
+ </section>
+ <section id="community" class="section community">
+  <div><p class="kicker">THE COMMUNITY</p><h2>Good ideas grow<br><span class="gradient">in good company.</span></h2><p>Connect with the official Jordan Innovation network, discover its conversations and apply to become a part of the community.</p></div><div class="community-links" id="community-links"></div>
+ </section>
+ <noscript><p>Enable JavaScript to browse the archive, or visit <a href="https://jordaninnovation.ai/">Jordan Innovation</a> directly.</p></noscript>
+</main>
+<footer class="footer"><div class="footer-inner"><a class="brand" href="#home"><span class="brandmark">JI<span></span></span><span>Jo<span class="gold">-Innovation</span></span></a><p>Independent discovery by <a href="https://samertall.com/">Samer Tallauze</a>. Source: <a href="https://jordaninnovation.ai/">Jordan Innovation</a>. Not affiliated with the original organizer. Original articles and recordings remain with their respective owners.</p><a href="https://commons.wikimedia.org/wiki/File:Amman_skyline.jpg" target="_blank" rel="noopener noreferrer" class="caption">Amman photograph: Yucalyptus · CC0 ↗</a></div></footer>
+</body></html>
